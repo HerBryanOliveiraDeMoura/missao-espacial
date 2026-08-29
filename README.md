@@ -45,6 +45,3 @@ Nesse projeto pratiquei:
 Praticar cálculos e aprender a trabalhar com diferentes variáveis em Python, usando uma ideia de **viagem espacial 🚀** para deixar o projeto mais divertido.
 
 👨‍💻 **Autor:** Her Bryan
-
-
-👨‍💻 **Autor:** Her Bryan
